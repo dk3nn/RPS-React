@@ -1,0 +1,29 @@
+.scoreBoard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 20px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.scoreBoard h3 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.scoreContainer {
+  display: flex;
+  gap: 20px;
+  font-size: 18px;
+  padding: 5px 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.scoreItem {
+  display: flex;
+  gap: 5px;
+}

@@ -1,0 +1,12 @@
+.resultDisplay {
+  text-align: center;
+  font-size: 20px;
+  padding: 10px;
+  background: white;
+}
+
+.resultDisplay h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: normal;
+}

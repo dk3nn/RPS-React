@@ -1,0 +1,26 @@
+.computerSection {
+  width: 100%;
+  text-align: center;
+}
+
+.computerSection h2 {
+  margin-top: 0px;
+  color: black;
+  margin-bottom: 10px;
+  font-size: 25px;
+}
+
+.throwImage {
+  width: 200px;
+  height: 200px;
+  margin: 0px auto 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 10px;
+  background: white;
+}
+
+.shufflingText {
+  color: black;
+  font-size: 20px;
+}

@@ -1,0 +1,17 @@
+.resetButton {
+  background: white;
+  color: black;
+  border: 1px solid #ddd;
+  padding: 10px 30px;
+  border-radius: 5px;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 20px;
+  font-weight: bold;
+  width: auto;
+  white-space: nowrap;
+  margin-top: 10px;
+}
+
+.resetButton:hover {
+  background: #7eace9;
+}

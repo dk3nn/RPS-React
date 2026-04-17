@@ -1,0 +1,40 @@
+.playerSection {
+  width: 100%;
+}
+
+.playerSection h2 {
+  margin-top: 0px;
+  color: black;
+  margin-bottom: 10px;
+  font-size: 25px;
+  text-align: center;
+}
+
+.throwContainer {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.throwWrapper {
+  padding: 10px;
+  background: white;
+  cursor: pointer;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+}
+
+.throwImage {
+  width: 200px;
+  height: 200px;
+  display: block;
+}
+
+.throwWrapper:hover {
+  background: #048d04;
+}
+
+.selected {
+  background: #ff0000;
+  border: 1px solid black;
+}
